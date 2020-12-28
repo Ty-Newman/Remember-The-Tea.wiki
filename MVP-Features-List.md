@@ -21,8 +21,8 @@ Minimum Viable Product Feature List
 ## 5. List Summary
 
 - Displays a summery of the list which may contain:
--- Time
--- Number of tasks
--- Number of completed tasks
+ Time
+ Number of tasks
+ Number of completed tasks
 
 ## 6. Search
