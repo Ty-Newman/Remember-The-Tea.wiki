@@ -1,3 +1,6 @@
+![DB Diagram](./RememberTheTea_Schema.png)
+
+
 ## `Users`
 
 | column name       | data type | details                   |
