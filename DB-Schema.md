@@ -21,8 +21,8 @@
 | `hashedPassword`  | string    | not null                  |
 | `createdAt`       | datetime  | not null                  |
 
-- `Lists` `belongsTo` `User`
-- `List` `hasMany` `Tasks`
+- Lists `belongsTo` `User`
+- List `hasMany` `Tasks`
 
 ## `Tasks`
 
@@ -36,4 +36,4 @@
 | `priority`        | integer   | not null                  |
 | `createdAt`       | datetime  | not null                  |
 
-- `Tasks` `belongsTo` `Lists`
+- Tasks `belongsTo` `Lists`
