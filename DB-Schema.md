@@ -37,3 +37,4 @@
 | `createdAt`       | datetime  | not null                  |
 
 - Tasks `belongsTo` `Lists`
+
