@@ -2,7 +2,7 @@ Welcome to the Remember-The-Tea wiki!
 
 This project will be based off of Remember The Milk.
 
-Remember The Tea, a Remember the Milk clone, that allows users to make reminders, tasks and to-do lists.
+Remember The Tea, a re-imagination of Remember the Milk clone from the perspective of Uncle Iroh, that allows users to make reminders, tasks and to-do lists.
 
 ## [MVP Feature List]
 
