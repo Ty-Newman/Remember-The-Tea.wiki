@@ -1,4 +1,4 @@
-![DB Diagram](./RememberTheTea_Schema.png)
+![DB Diagram](https://github.com/Ty-Newman/Remember-The-Tea/blob/main/RememberTheTea_Schema.png?raw=true)
 
 
 ## `Users`
