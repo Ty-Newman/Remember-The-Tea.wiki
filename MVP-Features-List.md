@@ -25,4 +25,3 @@ Minimum Viable Product Feature List
  - Number of tasks
  - Number of completed tasks
 
-## 6. Search
